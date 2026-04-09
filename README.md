@@ -1,16 +1,41 @@
-## Hi there 👋
+# Neha D
 
+> AI & Data Science Student | Bengaluru, India
 
-**nehadev28/nehadev28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I am an aspiring AI & Data Science student passionate about machine learning, data analysis, and building intelligent systems. I enjoy learning new technologies and solving real-world problems.
 
+---
+
+## Education
+
+**Bachelor's in AI & Data Science**  
+2023 - Present
+
+---
+
+## Skills
+
+`C Programming` `Python` `Machine Learning` `Data Analysis` `Communication`
+
+---
+
+## Projects
+
+**Project 1:** Add your project description here.
+
+**Project 2:** Add your project description here.
+
+---
+
+## Contact
+
+📧 **Email:** your-email@example.com  
+🔗 **LinkedIn:** [View Profile](https://www.linkedin.com/in/neha-d-196bb4312)
+
+---
+
+*© 2026 Neha D | Portfolio*
